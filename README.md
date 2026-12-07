@@ -42,7 +42,7 @@ src/app/
   events/event-details/        event details, session list, create-session form
   events/create-event/         create-event form
   services/                    event data, auth, route resolver and guard, toastr wrapper
-  user/                        lazy-loaded login and profile pages
+  user/                        login page and the lazy-loaded profile module
   nav/                         navigation bar
   errors/404.component.ts      not-found page
   model/                       event, session and user models
